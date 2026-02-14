@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Desafio soma</h1>
+ 
+  <script>
+
+   function somar(n1,n2){
+    return n1 + n2
+
+   }
+let n3 = somar(10,10)
+  function calcular(n,x,y){
+switch(y){
+   case  "+": return parseFloat( n + x)
+
+   case "-": return parseFloat( n - x)
+ 
+   case "*": return parseFloat(n * x)
+
+   case "/": return parseFloat(n / x)
+
+   default: return "Valor inválido";
+}
+
+  }
+
+  console.log(calcular(2,3,"+"))
+  console.log(calcular(10,10,"*"))
+  console.log(calcular(5,4,"-"))
+  console.log(calcular(5,2,"/"))
+   function ehPar(X){
+   let par =(X % 2==0) ? "Sim":"Não"
+
+  return par;
+  
+
+
+
+   }
+   console.log("O número é par ?" + ehPar(5))
+   function ehBissexto(Y){
+   let bissexto =(Y % 4 ==0 && Y % 400== 0 || Y % 100!=0) ? "Sim":"Não"
+
+  return bissexto;
+  
+
+
+
+   }
+   console.log("O ano é bissexto ?" + ehBissexto(2000))
+   console.log("O ano é bissexto ?" + ehBissexto(1800))
+  </script>
+
+ 
+</body>
+</html>

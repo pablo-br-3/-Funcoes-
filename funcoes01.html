@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+</head>
+<body>
+    <h1>Função</h1>
+    <input type="number" name="" id="input">
+    <button onclick="mostrarTabuada()">Mostrar tabuada</button>
+    <button onclick="apagarTabuada()">Reset</button>
+    <div id="output"></div>
+    <script>
+        const input = document.getElementById("input")
+        const output = document.getElementById("output")
+         
+        function mostrarTabuada(){
+              let outputhtml = ""
+            
+            // let inputValue = input.value
+            // alert("cliquei no botão e o número é " + inputValue)
+             
+             let inputValue = input.value
+               apagarTabuada()
+            for(let x = 0;x<=100;x++){
+               let resultado = inputValue * x   
+             outputhtml +=`<p> ${inputValue} X ${x} = ${resultado}</p>`      
+            
+}
+       
+ 
+  output.innerHTML = outputhtml
+        }
+        function apagarTabuada(){
+        let outputhtml = ""  
+        input.value =
+        outputhtml +=`<p></p>` 
+        output.innerHTML = outputhtml
+        }
+       
+
+    </script>
+</body>
+</html>

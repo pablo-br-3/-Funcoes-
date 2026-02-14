@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Função calcular área do triângulo</h1>
+    <label for="input1">Base : 
+    <input type="number" name="" id="input1" placeholder="Digite a o número da base"></label>
+    <label for="input2">Altura : 
+    <input type="number" name="" id="input2"placeholder="Digite a o número da altura"></label>
+   
+    <button onclick="CalcularArea()">Calcular Area</button>
+    <button onclick="CalcularAreaPrompt()">Calcular Area Prompt</button>
+    <button onclick="Reset()">Reset</button>
+    <div id="output"></div>
+    <script>
+      
+        const input1 = document.getElementById("input1")
+        const input2 = document.getElementById("input2")
+      
+        const output = document.getElementById("output")
+        function CalcularArea(){
+          let outputhtml = ""
+          let input1Value = input1.value
+          let input2Value = input2.value
+          let area = (input1Value * input2Value) / 2
+          Reset()
+         outputhtml += `<p>A Area do triângulo de base ${input1Value} e altura ${input2Value} é ${area.toFixed(2)}</p>`
+        
+
+
+
+
+       output.innerHTML = outputhtml
+        }
+        function CalcularAreaPrompt(){
+            let outputhtml = ""
+          let n1 = parseFloat(prompt("Digite o número da base do triângulo"))
+          let n2 = parseFloat(prompt("Digite o número da altura do triângulo"))
+          let area = (n1 * n2) / 2
+          Reset()
+           outputhtml += `<p>A Area do triângulo de base ${input1Value} e altura ${input2Value} é ${area.toFixed(2)}</p>`
+         
+           output.innerHTML = outputhtml
+        }
+        function Reset(){
+         let outputhtml = ""
+         input1.value = 
+         input2.value = 
+            outputhtml += ""
+             output.innerHTML = outputhtml
+        }
+         
+       
+
+       
+ 
+  
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Função calcular área do triângulo</h1>
+    <label for="raio">Raio : 
+    <input type="number" name="" id="raio" placeholder="Digite o número do raio"></label>
+    
+    <button onclick="CalcularCircunferencia()">Calcular Area</button>
+    <button onclick="CalcularCircunferenciaPrompt()">Calcular Area Prompt</button>
+    <button onclick="Reset()">Reset</button>
+    <div id="output"></div>
+    <script>
+      
+        const raio = document.getElementById("raio")
+     
+      
+        const output = document.getElementById("output")
+        function CalcularCircunferencia(){
+          let outputhtml = ""
+          let raioValue = raio.value
+        
+          let area = (raioValue **2) * Math.PI
+          Reset()
+         outputhtml += `<p>A Area da circunferência de raio ${raioValue}  é ${area.toFixed(2)}</p>`
+
+
+
+
+       output.innerHTML = outputhtml
+        }
+        function CalcularCircunferenciaPrompt(){
+            let outputhtml = ""
+          let raioValue = parseFloat(prompt("Digite o número do raio da circunferência"))
+        
+          let area =(raioValue **2) * Math.PI
+          Reset()
+           outputhtml += `<p>A Area da circunferência de raio ${raioValue}  é ${area.toFixed(2)}</p>`
+         
+           output.innerHTML = outputhtml
+        }
+        function Reset(){
+         let outputhtml = ""
+         raio.value = 
+            outputhtml += ""
+             output.innerHTML = outputhtml
+        }
+         
+       
+
+       
+ 
+  
+
+    </script>
+</body>
+</html>

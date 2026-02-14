@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Funções calcular raio da circunferência</h1>
+    <label for="raio">Raio : 
+    <input type="number" name="" id="raio" placeholder="Digite o número do raio"></label>
+    
+    <button onclick="CalcularCircunferencia()">Calcular Area Output</button>
+    <button onclick="MostrarAlert()">Calcular Area Alert</button>
+    <button onclick="CalcularCircunferenciaPrompt()">Calcular Area Prompt</button>
+    <button onclick="CalcularCircunferenciaAlert()">Mostrar Alert do Prompt</button>
+    <button onclick="Reset()">Reset</button>
+    <div id="output"></div>
+    <script>
+      
+        const raio = document.getElementById("raio")
+     
+      
+        const output = document.getElementById("output")
+        function CalcularCircunferencia(mostraralert){
+        
+          let raioValue = raio.value
+          
+          let area = (raioValue **2) * Math.PI
+        Reset()
+         
+
+         mostrarMensagem(raioValue,area)
+     
+      Reset(raioValue,area)
+MostrarAlert(raioValue,area)
+       
+        }
+        function MostrarAlert(mostraralert){
+         let raioValue = raio.value       
+          let area = (raioValue **2) * Math.PI
+          Reset()
+          MostrarMensagemAlert(raioValue,area)
+        }
+function MostrarMensagemAlert(raioValue,area){
+    alert("A Area da circunferência de raio " + raioValue+  " é " + area.toFixed(2))
+    let mostraralert = MostrarMensagemAlert()
+    MostrarAlert(mostraralert)
+}
+          
+      
+        function mostrarMensagem(raioValue,area){
+         
+            let outputhtml = ""
+            outputhtml += `<p>A Area da circunferência de raio ${raioValue}  é ${area.toFixed(2)}</p>`
+            output.innerHTML = outputhtml
+            let mensagem = mostrarMensagem()
+       
+            Reset(mensagem)
+           
+            CalcularCircunferencia(mensagem)
+        }
+             
+        
+       function Reset(){
+       outputhtml =""
+         raio.value=
+        
+       
+            output.innerHTML =outputhtml
+        }
+     
+         function CalcularCircunferenciaPrompt(mensagemprompt,mensagemalert){
+          let raiovalue = parseFloat(prompt("Digite o número do raio da circunferência"))
+          let areaprompt =(raiovalue **2) * Math.PI
+             Reset()
+        mostrarMensagemPrompt(raiovalue,areaprompt)
+        mostrarMensagemPromptAlert(raiovalue,areaprompt)
+        
+         
+        }
+         function CalcularCircunferenciaAlert(mensagemalert){
+          let raiovalue1 = parseFloat(prompt("Digite o número do raio da circunferência"))
+          let areaprompt1 =(raiovalue1 **2) * Math.PI
+         
+             Reset()
+            mostrarMensagemPromptAlert(raiovalue1,areaprompt1)
+         }
+      
+          function mostrarMensagemPrompt(raiovalue,areaprompt){
+            let outputhtml = ""
+             outputhtml += `<p>A Area da circunferência de raio ${raiovalue}  é ${areaprompt.toFixed(2)}</p>`
+         
+            output.innerHTML = outputhtml
+                let mensagemprompt = mostrarMensagemPrompt()
+                CalcularCircunferenciaPrompt(mensagemprompt)
+               
+          }
+            function mostrarMensagemPromptAlert(raiovalue1,areaprompt1){
+                alert("A Area da circunferência de raio " + raiovalue1+  " é "+ areaprompt1.toFixed(2))
+let mensagemalert = mostrarMensagemPromptAlert()
+CalcularCircunferenciaAlert(mensagemalert)
+
+            }
+       
+
+       
+ 
+  
+
+    </script>
+</body>
+</html>
